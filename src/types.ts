@@ -1,4 +1,4 @@
-export interface Result {
-  divs: DOMRect[];
-  styled: DOMRect[];
+export interface LeversParameters {
+  syncToUrl?: boolean;
+  clearParamsBetweenStories?: boolean;
 }

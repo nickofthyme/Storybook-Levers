@@ -1,10 +1,12 @@
-export const ADDON_ID = "my-addon";
-export const TOOL_ID = `${ADDON_ID}/tool`;
+export const ADDON_ID = 'addon-levers';
 export const PANEL_ID = `${ADDON_ID}/panel`;
-export const TAB_ID = `${ADDON_ID}/tab`;
-export const KEY = `my-addon`;
+export const KEY = `levers`;
 
-export const EVENTS = {
-  RESULT: `${ADDON_ID}/result`,
-  REQUEST: `${ADDON_ID}/request`,
-};
+export const buttonType = Symbol('button');
+
+export const enum Events {
+  Set = `${ADDON_ID}/set`,
+  UpdateValue = `${ADDON_ID}/update-value`,
+  Sync = `${ADDON_ID}/sync`,
+  Call = `${ADDON_ID}/call`,
+}

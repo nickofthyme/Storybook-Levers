@@ -80,7 +80,7 @@ To get started, replace this README with the content in this sample template.
 First, install the package.
 
 ```sh
-npm install --save-dev my-addon
+npm install --save-dev storybook-addon-levers
 ```
 
 Then, register it as an addon in `.storybook/main.js`.
@@ -95,7 +95,7 @@ const config: StorybookConfig = {
   // ...rest of config
   addons: [
     '@storybook/addon-docs'
-    'my-addon', // 👈 register the addon here
+    'storybook-addon-levers', // 👈 register the addon here
   ],
 };
 
@@ -160,9 +160,9 @@ const config: StorybookConfig = {
   addons: [
     "@storybook/addon-docs",
     {
-      name: "my-addon",
+      name: "storybook-addon-levers",
       options: {
-        // 👈 options for my-addon go here
+        // 👈 options for storybook-addon-levers go here
       },
     },
   ],
